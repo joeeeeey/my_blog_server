@@ -78,4 +78,8 @@ $ rerun ./bin/puma # rerun 热重启
 $  ./bin/puma -e production -d
 ```
 
+# License
+
+This project is licensed under the MITNC-1.0 (MIT + NO CLAUDE) license. See [LICENSE](LICENSE).
+
 
